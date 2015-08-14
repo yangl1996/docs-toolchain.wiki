@@ -1,5 +1,3 @@
-# Deploying
-
 ### Install the requirements
 
 Besides the standard library, the toolchain uses the following Python modules.
